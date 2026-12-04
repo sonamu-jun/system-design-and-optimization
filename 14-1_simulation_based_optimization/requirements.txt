@@ -1,0 +1,13 @@
+# Python 3.12. Runtime packages for the five notebooks (VS Code / Jupyter).
+# Original per-example requirements are preserved under examples/.
+# BPTK-Py 2.1.1 pins numpy, pandas, scipy and matplotlib to its original versions.
+jupyterlab>=4.0,<5
+ipykernel>=6,<8
+ipympl>=0.10,<1
+ipywidgets==8.1.7
+simpy==4.1.1
+Mesa==3.3.0
+seaborn==0.13.2
+tqdm==4.67.1
+bptk-py==2.1.1
+openseespy==3.7.1.2

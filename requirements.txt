@@ -1,7 +1,13 @@
-# Python 3.12 local environment for non-DQN notebooks
+# Python 3.12 local environment
 jupyterlab>=4.0,<5
 ipympl>=0.10,<1
 matplotlib>=3.8,<4
 numpy>=1.26,<3
 
-# The four DQN notebooks use PyTorch in Google Colab.
+# Reinforcement learning notebook and rl-volley
+ipython>=8,<10
+ipywidgets>=8,<9
+pygame>=2.6,<3
+sympy>=1.13,<2
+torch>=2.3,<3
+tqdm>=4.66,<5
